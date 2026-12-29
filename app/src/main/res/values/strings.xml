@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">PR.SOCIAL Assistant</string>
+    <string name="share_intent_label">Import Task URL</string>
+
+    <!-- Navigation Destinations -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_portal">Portal</string>
+    <string name="nav_portal_full">PR.SOCIAL Portal</string>
+    <string name="nav_accounts">Accounts</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_tasks_full">Task Queue</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_monitor_full">Run Monitor</string>
+    <string name="nav_evidence">Evidence</string>
+    <string name="nav_api_security">API &amp; Security</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_more">More</string>
+    <string name="nav_more_sheet_title">Workspace Sections</string>
+
+    <!-- General Actions & Status -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_close">Close</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_add">Add</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_close_dialog">Close dialog</string>
+    <string name="cd_portal_banner">Dark graphite PR.SOCIAL workspace banner</string>
+    <string name="cd_evidence_preview">Selected screenshot evidence preview</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Command Dashboard</string>
+    <string name="dashboard_subtitle">Real-time local telemetry from your workspace database</string>
+    <string name="dashboard_quick_actions">Quick Actions</string>
+    <string name="dashboard_daily_activity">Daily Activity (7 Days)</string>
+    <string name="dashboard_weekly_activity">Weekly Activity (4 Weeks)</string>
+    <string name="dashboard_recent_activity">Recent Activity</string>
+    <string name="dashboard_no_activity">No recorded activity yet. Add an account or import a task URL to start tracking real events.</string>
+    <string name="dashboard_kpi_profiles">Registered Profiles</string>
+    <string name="dashboard_kpi_pending">Pending Tasks</string>
+    <string name="dashboard_kpi_awaiting_action">Awaiting Action</string>
+    <string name="dashboard_kpi_awaiting_evidence">Evidence Pending</string>
+    <string name="dashboard_kpi_completed">Completed Manually</string>
+    <string name="dashboard_primary_account">Primary Account</string>
+    <string name="dashboard_no_primary">No primary account set</string>
+    <string name="dashboard_api_status">Partner API Status</string>
+    <string name="dashboard_last_sync">Last Refresh</string>
+
+    <!-- Portal -->
+    <string name="portal_title">PR.SOCIAL Portal</string>
+    <string name="portal_subtitle">Safe browser handoff and manual task URL intake</string>
+    <string name="portal_open_official">Open Official PR.SOCIAL</string>
+    <string name="portal_import_card_title">Import Task Manually</string>
+    <string name="portal_safety_notice">Sign in directly inside Chrome Custom Tabs. This app never accesses browser cookies, passwords, OTPs, or private website data.</string>
+    <string name="portal_shared_url_banner">Shared URL received — review details below before importing.</string>
+
+    <!-- Accounts -->
+    <string name="accounts_title">Instagram Accounts</string>
+    <string name="accounts_subtitle">Metadata only — passwords are never requested or stored</string>
+    <string name="accounts_add">Add Account</string>
+    <string name="accounts_empty_title">No Accounts Registered</string>
+    <string name="accounts_empty_body">Register Instagram profile metadata to manually tag tasks and track workflow sessions.</string>
+
+    <!-- Tasks -->
+    <string name="tasks_title">Task Queue</string>
+    <string name="tasks_subtitle">Human-reviewed tasks with manual confirmation</string>
+    <string name="tasks_import">Import Task</string>
+    <string name="tasks_empty_title">Queue Is Empty</string>
+    <string name="tasks_empty_body">Paste a task URL in PR.SOCIAL Portal or share a link from another app to add your first task record.</string>
+
+    <!-- Monitor -->
+    <string name="monitor_title">Run Monitor</string>
+    <string name="monitor_subtitle">Local workflow session timer &amp; event stream</string>
+    <string name="monitor_notice">Tracks app workflow state only. Never controls Instagram or simulates user interactions.</string>
+    <string name="monitor_start">Start Session</string>
+    <string name="monitor_pause">Pause</string>
+    <string name="monitor_resume">Resume</string>
+    <string name="monitor_end">End Session</string>
+
+    <!-- Evidence -->
+    <string name="evidence_title">Evidence Vault</string>
+    <string name="evidence_subtitle">Original screenshots selected via Android Photo Picker</string>
+    <string name="evidence_pick">Select Screenshot</string>
+    <string name="evidence_empty_title">No Evidence Attached</string>
+    <string name="evidence_empty_body">Attach manually captured screenshots using the zero-permission Android Photo Picker. Original gallery files are never modified.</string>
+
+    <!-- API & Security -->
+    <string name="api_title">API &amp; Security</string>
+    <string name="api_subtitle">Read-only Partner API v2 diagnostics &amp; safeguards</string>
+    <string name="api_test_connection">Test Connection</string>
+    <string name="api_limitation_note">POST https://api.pr.social/v2 is a partner/provider API (services, add, status, cancel, balance), not an end-user microtask API. This app implements only the read-only balance diagnostic via a user-hosted HTTPS backend proxy. Paid order creation and undocumented endpoints are omitted.</string>
+    <string name="api_credential_masked">Server-side secret only (not stored on device)</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Theme, exports, database tools &amp; privacy</string>
+    <string name="settings_app_version">1.0.0 (Build 1)</string>
+</resources>

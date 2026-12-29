@@ -1,0 +1,6 @@
+{
+  "name": "PR.SOCIAL Task Assistant",
+  "description": "Human-controlled native Android task-management assistant with Room local persistence, Custom Tabs handoff, Photo Picker evidence tracking, live workflow monitoring, and backend-only Partner API v2 balance diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
