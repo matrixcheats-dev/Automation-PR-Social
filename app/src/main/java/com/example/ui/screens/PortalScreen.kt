@@ -227,6 +227,51 @@ fun PortalScreen(
             }
         }
 
+        // Instagram sign-in handoff. Authentication stays in the user's browser.
+        item {
+            GraphiteCard(modifier = Modifier.fillMaxWidth()) {
+                Text(
+                    text = "Instagram Web Sign-in",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onSurface
+                )
+                Spacer(modifier = Modifier.height(6.dp))
+                Text(
+                    text = "Open Instagram in your browser and sign in there. This app does not read or store your Instagram password, cookies, or session.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Spacer(modifier = Modifier.height(12.dp))
+                Button(
+                    onClick = {
+                        when (
+                            val res = SafeBrowserHelper.openUrl(
+                                context,
+                                "https://www.instagram.com/",
+                                toolbarColor
+                            )
+                        ) {
+                            is BrowserLaunchResult.Launched -> onShowMessage(
+                                "Instagram opened. Complete sign-in manually in your browser."
+                            )
+                            is BrowserLaunchResult.Failed -> onShowMessage(res.message)
+                        }
+                    },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("open_instagram_button")
+                ) {
+                    Icon(
+                        imageVector = Icons.Outlined.OpenInBrowser,
+                        contentDescription = null,
+                        modifier = Modifier.size(18.dp)
+                    )
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text("Open Instagram sign-in")
+                }
+            }
+        }
+
         item {
             SafetyNoticeBanner(
                 text = stringResource(R.string.portal_safety_notice),
