@@ -47,15 +47,20 @@ jobs:
           echo "sdkmanager=$SDKMANAGER" >> "$GITHUB_OUTPUT"
           echo "Using $SDKMANAGER"
 
-      - name: Install Android SDK platform and build tools
+      - name: Accept Android SDK licenses and install packages
         shell: bash
         run: |
           set -euo pipefail
           SDKMANAGER="${{ steps.android-sdk.outputs.sdkmanager }}"
+          set +o pipefail
           yes | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --licenses
-          "$SDKMANAGER" --sdk_root="$ANDROID_HOME" \
+          yes | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" \
             "platforms;android-37" \
             "build-tools;36.0.0"
+          set -o pipefail
+          "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --list_installed
+          test -d "$ANDROID_HOME/platforms/android-37"
+          test -d "$ANDROID_HOME/build-tools/36.0.0"
 
       - name: Create temporary debug signing key
         run: |
