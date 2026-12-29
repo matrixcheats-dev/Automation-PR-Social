@@ -56,7 +56,8 @@ jobs:
           yes | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --licenses
           yes | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" \
             "platforms;android-37" \
-            "build-tools;36.0.0"
+            "build-tools;36.0.0" \
+            --channel=3
           set -o pipefail
           "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --list_installed
           test -d "$ANDROID_HOME/platforms/android-37"
